@@ -50,6 +50,7 @@ og heldur áfram að elta ef meira en 40 cm. Vélmennið á að stoppa og bíða
 Búið til sér task (thread) sem sér um að birta upplýsingar á skjá það sem vélmennið er að gera t.d beygi til hægri , fer áfram o.s.frv
 
 #### dæmi um kóða
+Ath þessi kóði er ókláraður og parametrar ekki fínstilltir hann er aðeins til að koma ykkur af stað
 ```C++
   const int CENTER_FOV =158;
   const int OFFSET_X = 15;
