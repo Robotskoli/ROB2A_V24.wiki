@@ -11,7 +11,7 @@ Vægi þátta:
 
 Forritið fjarstýringu þannig að báðir snúðar virka til að færa róbot fram og aftur sem og snúa.  
 Forritið einnig tvo hnappa fyrir arm þ.e lyfta ,síga og opna / loka kló. Skráið niður í md skjal sem sýnir hvaða takki geri hvað.
-Hér er kóði sem hjálpar :-) **File - Examples - Clawboat control**  kóðar sem hjálpa ykkur
+Hér er kóði sem hjálpar :-) **Create a New Project - Select an Example Project - Clawboat control**  kóðar sem hjálpa ykkur
 ***
 
 **2.hluti 30 stig**
