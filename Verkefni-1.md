@@ -26,8 +26,8 @@ Dæmi um flæðirit og sudocode [hér](https://github.com/Robotskoli/Velmenni_1/
 **3. Hluti 50 stig af 100**
 
 Vægi þátta:
-1. Kóði 25 stig
-1. Flæðirit og eða sauðakóði 10 stig
+1. Kóði 20 stig
+1. Flæðirit og eða sauðakóði 5 stig
 1. Virkni (myndband) 25 stig
 
 Forritið robot þannig að hann leysi þraut sem er á mynd fyrir neðan.
