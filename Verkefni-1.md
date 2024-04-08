@@ -9,9 +9,9 @@ Búið til hlöðu í git (repository) gefið því nafnið Rob2 ath að hver ne
 **2.hluti suiside 30 stig af 100**
 
 Vægi þátta:
-1. Kóði 15 stig
+1. Kóði 10 stig
 - Fjöldi lína (hafa fáar), breytu og falla heiti (hafa lýsandi) taka út ónotaðan kóða.
-1. Flæðirit og eða sauðakóði 10 stig
+1. Flæðirit og eða sauðakóði 5 stig
 1. Virkni (myndband) 15 stig
 
 Við nýtum okkur **drivetrain** sem þið hafið kynnt ykkur, nýtið ykkur dæmin hér **Create a New Project - Select an Example Project - Moving forward** til að koma ykkur af stað
