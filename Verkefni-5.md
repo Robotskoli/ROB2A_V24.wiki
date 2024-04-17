@@ -7,6 +7,7 @@ Lesið allt í lesefni áður en þið byrjið verkefnið það er nauðsynlegt 
 Stillingar áður en þið byrjið, fylgið þessum leiðbeiningum.
 
 [Leiðbeiningar](https://kb.vex.com/hc/en-us/articles/360057337492-Fixing-Joints-to-Master-the-V5-Workcell)
+
 Lesefni:
 - [Workcell](https://education.vex.com/stemlabs/workcell)
 
