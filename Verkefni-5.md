@@ -11,6 +11,7 @@ Stillingar áður en þið byrjið, fylgið þessum leiðbeiningum.
 Lesefni:
 - [Workcell](https://education.vex.com/stemlabs/workcell)
 - [Potentiometer](https://kb.vex.com/hc/en-us/articles/360056940852-Using-the-Potentiometer-V2-with-the-V5-Workcell)
+- [Samsetning armur](https://content.vexrobotics.com/stem-labs/arm/build-instructions/lab-1-rev16.pdf)
 
 Vægi þátta:
 1. Kóði 50 stig
