@@ -2,6 +2,10 @@
 ## Keyra án þess að rekast á 50 stig
 
 Lesið allt i Lesefni áður en þið hefjið verkefnið
+Munið að hafa alltaf rúðustrikaða verkefnabók þar sem þið byrjið á  að
+teikna þrautina (vandamálið) til að gera ykkur grein fyrir því, takið síðan mynd og setjið á git í 
+viðeigandi verkefnamöppu.
+Gerið síðan sauðakóða þ.e lýsingu á því hvernig þið leysið það.
 
 Lesefni:
 - [Ultrasonic-RangeFinder](https://kb.vex.com/hc/en-us/articles/360038608771-Using-the-V5-3-Wire-UltraSonic-Range-Finder)
