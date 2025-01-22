@@ -1,7 +1,8 @@
 **Sonar og lightsensor vægi 15% af loka einkunn**
 ## Keyra án þess að rekast á 50 stig
 
-Lesið allt i Lesefni áður en þið hefjið verkefnið
+Lesið allt i Lesefni áður en þið hefjið verkefnið.
+
 Munið að hafa alltaf rúðustrikaða verkefnabók þar sem þið byrjið á  að
 teikna þrautina (vandamálið) til að gera ykkur grein fyrir því, takið síðan mynd og setjið á git í 
 viðeigandi verkefnamöppu.
